@@ -1,0 +1,20 @@
+`StringTable` class loads and keeps a localizable table of strings (can be HTML content) from specified string table files (Can be set via [AcspNet configuration](https://github.com/i4004/AcspNet/wiki/AcspNet-configuration))
+
+String table file example (StringTable.en.xml):
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+
+<items>
+	<item name="SiteTitle" value="AcspNet example application" />
+
+	<item name="PageTitleAbout" value="About Page" />
+	<item name="PageTitleLogin" value="Login" />
+	<item name="PageTitleProfile" value="Profile" />
+
+
+	<item name="PageTitle404" value="404 Not Found" />
+</items>
+```
+
+[<< Previous page](https://github.com/i4004/AcspNet/wiki/Data-collector) [Next page >>](https://github.com/i4004/AcspNet/wiki/File-reader)
