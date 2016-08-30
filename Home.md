@@ -1,4 +1,4 @@
-### Welcome to the AcspNet wiki!
+### Welcome to the Simplify.Web wiki!
 
 You can find documentation at the right sidebar.
 
