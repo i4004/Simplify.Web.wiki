@@ -1,7 +1,7 @@
-To create your first AcspNet application you can install [AcspNet project templates package](http://visualstudiogallery.msdn.microsoft.com/25a4534d-5a5b-4cce-aecf-523c3679a1c3) from visual studio online gallery,
-and then just use respective project templates:
+To create your first Simplify.Web application you can install the [Simplify.Web project templates package](https://visualstudiogallery.msdn.microsoft.com/e5283471-281b-4485-bb7f-ebde9224b373) from the visual studio online gallery,
+and then just use the respective project templates:
 
-![New project window](https://github.com/i4004/AcspNet/wiki/Images/GettingStarted1.png)
+![New project window](https://github.com/i4004/Simplify.Web/wiki/Images/GettingStarted1.png)
 
 Then just compile (it will download required nuget packages at first build) and run it.
 
@@ -9,21 +9,21 @@ Then just compile (it will download required nuget packages at first build) and 
 
 New project structure:
 
-![New project structure](https://github.com/i4004/AcspNet/wiki/Images/GettingStarted2.png)
+![New project structure](https://github.com/i4004/Simplify.Web/wiki/Images/GettingStarted2.png)
 
 Start debugging and after launch you will see "Hello world!" in default web-site page:
 
-![New project structure](https://github.com/i4004/AcspNet/wiki/Images/GettingStarted3.png)
+![New project structure](https://github.com/i4004/Simplify.Web/wiki/Images/GettingStarted3.png)
 
-### Typical AcspNet application consist of:
-* `Startup.cs` file - startup file for your application, here your should initialize [OWIN](http://owin.org/) components. AcspNet is also an owin middleware;
+### Typical Simplify.Web application consist of:
+* `Startup.cs` file - startup file for your application, here your should initialize [OWIN](http://owin.org/) components. Simplify.Web is also an owin middleware;
 
 ```csharp
 public class Startup
 {
     public void Configuration(IAppBuilder app)
     {
-       app.UseAcspNet();
+       app.UseSimplifyWeb();
     }
 }
 ```
@@ -36,13 +36,10 @@ public class Startup
 
 <items>
     <item name="SiteTitle" value="WebApplication5" />
-    <item name="FormTitleMessageBox" value="Information" />
     <item name="HtmlListDefaultItemLabel" value="Not selected..." />
 </items>
 ```
 SiteTitle - default and prefix site title, used by framework
-
-FormTitleMessageBox - message box control title, used by MessageBox class
 
 HtmlListDefaultItemLabel - lists generator control default item, used by ListsGenerator class
 
@@ -50,13 +47,12 @@ HtmlListDefaultItemLabel - lists generator control default item, used by ListsGe
 * `Templates/Master.tpl` file - web-site master template file, typically contains base layout for web-site (html, header, body tags);
 * `Controllers` folder - folder for placing your controller classes (can  be any folder);
 * `Views` folder - folder for placing your views classes (can  be any folder);
-* `Templates/AcspNet/MessageBox` folder for MessageBox class templates, this templates is used to generate error, informational or Ok message boxed.
 
 ### Defaults
 
-* by default "Styles", "Scripts", "Images", "Content" and "fonts" folders is opened for read access. Static files (css, js, images etc.) should be placed here
+* by default "styles", "scripts", "images", "content" and "fonts" folders is opened for read access. Static files (css, js, images etc.) should be placed here
 
 ### Examples
-You can find example AcspNet application which is using controllers, views, templates, localization, js/css frameworks, authentication and so on [here](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.SelfHosted)
+You can find example Simplify.Web application which is using controllers, views, templates, localization, js/css frameworks, authentication and so on [here](https://github.com/i4004/Simplify.Web/tree/master/src/Examples/Simplify.Web.Examples.SelfHosted)
 
-[Next page >>](https://github.com/i4004/AcspNet/wiki/Main-AcspNet-principles)
+[Next page >>](https://github.com/i4004/Simplify.Web/wiki/Main-Simplify.Web-principles)
