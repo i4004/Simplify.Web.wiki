@@ -1,19 +1,19 @@
 ## Main info
 1. [[Getting Started]]
-1. [[Main AcspNet principles]]
-1. **AcspNet controllers**
+1. [[Main Simplify.Web principles]]
+1. **Simplify.Web controllers**
  - [[Controllers basics]]
  - [[Controllers attributes]]
  - [[Controllers routing]]
  - [[Controllers responses]]
  - [[Controllers properties]]
  - [[Controllers model binding]]
-1. **AcspNet views**
+1. **Simplify.Web views**
  - [[Views basics]]
  - [[Views properties]]
-1. **AcspNet templates**
+1. **Simplify.Web templates**
  - [[Working with templates]]
-1. [[AcspNet configuration]]
+1. [[Simplify.Web configuration]]
 1. [[Templates variables]]
 1. [[Static content]]
 
@@ -22,17 +22,16 @@
 1. [[Data collector]]
 1. [[String table]]
 1. [[File reader]]
-1. [[AcspNet context]]
+1. [[Web context]]
 1. [[Environment]]
 1. [[Language manager]]
 1. [[Redirector]]
 1. **HTML**
- - [[Message box]]
  - [[Lists generator]]
 
 ## Extra
 1. [[Dependency Injection]]
-1. [[Custom AcspNet bootstrapper]]
+1. [[Custom Simplify.Web bootstrapper]]
 1. [[Custom controller response]]
 1. [[Mocking controllers and views]]
 1. [[Authentication]]
@@ -40,11 +39,13 @@
 1. [[Custom view model validators]]
 
 ## Examples
-1. [AcspNet example application (self-hosted)](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.SelfHosted)
-1. [Katana (ASP.NET/IIS) hosting example](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.Katana)
-1. [NOWIN hosting example](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.Nowin)
-1. [Windows-service hosting example](https://github.com/i4004/AcspNet/tree/master/src/Examples/AcspNet.Examples.WindowsService)
+1. [Self-hosted example](https://github.com/i4004/Simplify.Web/tree/master/src/Examples/Simplify.Web.Examples.SelfHosted)
+1. [Katana (ASP.NET/IIS) hosting example](https://github.com/i4004/Simplify.Web/tree/master/src/Examples/Simplify.Web.Examples.Katana)
+1. [NOWIN web-server usage example](https://github.com/i4004/Simplify.Web/tree/master/src/Examples/Simplify.Web.Examples.Nowin)
+1. [Windows-service hosting example](https://github.com/i4004/Simplify.Web/tree/master/src/Examples/Simplify.Web.Examples.WindowsService)
 
 ## Extensions
-1. [[AcspNet.Json]]
-1. [[AcspNet.Owin.Security.AesDataProtectorProvider]]
+1. [[Simplify.Web.Json]]
+1. [[Simplify.Web.Multipart]]
+1. [[Simplify.Web.MessageBox]]
+1. [[Owin.Security.AesDataProtectorProvider]]
