@@ -1,7 +1,7 @@
 To create your first Simplify.Web application you can install the [Simplify.Web project templates package](https://visualstudiogallery.msdn.microsoft.com/e5283471-281b-4485-bb7f-ebde9224b373) from the visual studio online gallery,
 and then just use the respective project templates:
 
-![New project window](https://github.com/i4004/Simplify.Web/wiki/Images/GettingStarted1.png)
+![New project window](https://github.com/i4004/Simplify.Web/wiki/Images/getting-started-1.png)
 
 Then just compile (it will download required nuget packages at first build) and run it.
 
@@ -9,11 +9,11 @@ Then just compile (it will download required nuget packages at first build) and 
 
 New project structure:
 
-![New project structure](https://github.com/i4004/Simplify.Web/wiki/Images/GettingStarted2.png)
+![New project structure](https://github.com/i4004/Simplify.Web/wiki/Images/getting-started-2.png)
 
 Start debugging and after launch you will see "Hello world!" in default web-site page:
 
-![New project structure](https://github.com/i4004/Simplify.Web/wiki/Images/GettingStarted3.png)
+![New project structure](https://github.com/i4004/Simplify.Web/wiki/Images/getting-started-3.png)
 
 ### Typical Simplify.Web application consist of:
 * `Startup.cs` file - startup file for your application, here your should initialize [OWIN](http://owin.org/) components. Simplify.Web is also an owin middleware;
