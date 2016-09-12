@@ -1,9 +1,9 @@
-##### Simplify.Web uses [MVC pattern](https://en.wikipedia.org/wiki/Model-view-controller), so it has:
+#### Simplify.Web uses [MVC pattern](https://en.wikipedia.org/wiki/Model-view-controller), so it has:
 * Controllers (which processes HTTP request);
 * Views (which generates page contents (not needed for small pages, because [StaticTpl](https://github.com/i4004/Simplify.Web/blob/master/src/Simplify.Web/Responses/StaticTpl.cs) controller response or [Tpl](https://github.com/i4004/Simplify.Web/blob/master/src/Simplify.Web/Responses/Tpl.cs) controller response can be used));
 * Model - your entity classes.
 
-##### It uses [MVVM pattern](https://en.wikipedia.org/wiki/Model_View_ViewModel):
+#### It uses [MVVM pattern](https://en.wikipedia.org/wiki/Model_View_ViewModel):
 * Controllers can get view model from HTTP request using `Controller<T>` And `AsyncController<T>` controllers base classes and `Model` property in them;
 * Can set view model to HTTP response by [ITemplate.Model](https://github.com/i4004/Simplify/blob/master/src/Simplify.Templates/TemplateModelExtensions.cs) extension method.
 
