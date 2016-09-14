@@ -1,4 +1,4 @@
-In addition to [controllers responses](https://github.com/i4004/Simplify.Web/wiki/Controllers-responses) you can work with framework via controller properties:
+In addition to [controllers responses](https://github.com/i4004/Simplify.Web/wiki/Controllers-responses) you can work with framework via controller properties
 
 * [RouteParameters](https://github.com/i4004/Simplify.Web/wiki/Controllers-routing) - dynamic object for accessing parsed route path dynamic parts;
 * [Context](https://github.com/i4004/Simplify.Web/wiki/Web-context) - wrapper for Microsoft OWIN Context, Response, Request, query string, form data, properties to get current URLs;
