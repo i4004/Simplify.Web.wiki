@@ -1,10 +1,9 @@
-View model can be serialized from HTTP GET request query string or POST data and then used in controller:
-
-To do this, you should use `Controller<T>` or `AsyncController<T>` base classes for your controller, and  then specify a model type in type parameter `T`.
+View model can be serialized from a HTTP GET request query string or a POST data and then used in the controller.
+To do this, you should use `Controller<T>` or `AsyncController<T>` base classes for your controller, and then specify a model type in type parameter `T`.
 
 ### Example
 
-View model class:
+#### View model class
 ```csharp
 public class LoginViewModel
 {
@@ -18,7 +17,7 @@ public class LoginViewModel
 }
 ```
 
-Controller:
+#### Controller
 ```csharp
 public class LoginController : Controller<LoginViewModel>
 {
@@ -35,7 +34,7 @@ public class LoginController : Controller<LoginViewModel>
 }
 ```
 
-Form:
+#### Form
 ```html
 <form method="post">
 	<input type="text" name="UserName" />
@@ -45,30 +44,30 @@ Form:
 </form>
 ```
 
-*Note, what model serialization and validation will be executed only on `Model` property first access.*
+*Note, what model serialization and validation will be executed only on the `Model` property first access.*
 
-By default view model will be serialized from HTTP GET query string or standard HTTP POST form data (depending on current request method).
-For JSON type of data you can use [JSON serializer](https://github.com/i4004/AcspNet/wiki/AcspNet.Json).
+By default view model will be serialized from the HTTP GET query string or the HTTP POST form data (depending on current request method).
+For a JSON type of data you can use [JSON serializer](https://github.com/i4004/Simplify.Web.Json).
 
 ### Properties types
 
-Supported view model properties types by default: `string`, `bool`, `bool?`, `int`, `int?`, `decimal`, `decimal?`, `DateTime`, `DateTime?`.
+Supported view model properties types by default: `string`, `bool`, `bool?`, `int`, `int?`, `decimal`, `decimal?`, `DateTime`, `DateTime?`, `long`, `long?`.
 
 For `DateTime` serialization you can use `DateTimeFormat` attribute.
-By this attribute you can specify `DateTime` source data format, for example: `[DateTimeFormat("dd.MM.yyyy Hh:mm")]`
+By this attribute you can specify the `DateTime` source data format, for example: `[DateTimeFormat("dd.MM.yyyy Hh:mm")]`
 
 ### Properties validation
 
-All validation attributes can be found in `AcspNet.ModelBinding.Attributes` namespace;
+All validation attributes can be found in `Simplify.Web.ModelBinding.Attributes` namespace;
 
 Available properties validation attributes by default:
 
-* `[Required]` - indicates what field is required field (can be set for any supported field types);
-* `[MaxLength(5)]` - specifying string property maximum length;
-* `[MinLength(2)]` - specifying string property minimum length;
+* `[Required]` - indicates what field is a required field (can be set for any supported field types);
+* `[MaxLength(5)]` - specifies string property maximum length;
+* `[MinLength(2)]` - specifies string property minimum length;
 * `[EMailAttribute(2)]` - string property should be a valid e-mail address;
 * `[Regex(^[a-zA-Z]+$)]` - string property should match specified regular expression;
 
-[Full example](https://github.com/i4004/AcspNet/blob/master/src/Examples/AcspNet.Examples.SelfHosted)
+[Full example](https://github.com/i4004/Simplify.Web/blob/master/src/Examples/Simplify.Web.Examples.SelfHosted)
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Controllers-properties) [Next page >>](https://github.com/i4004/AcspNet/wiki/Views-basics)
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Controllers-properties) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Views-basics)
