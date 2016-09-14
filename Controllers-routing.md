@@ -47,7 +47,7 @@ In the controller routing you can specify a dynamic parts which will be parsed a
 	}
 ```
 
-On request like "http://mywebsite.com/user/show/foouser", `currentUserName` variable will contain 'foouser'.
+On request like "http://mywebsite.com/user/show/foouser", `currentUserName` variable will contain `foouser`.
 
 ### Specifying variable type
 
@@ -63,7 +63,7 @@ On request like "http://mywebsite.com/user/show/foouser", `currentUserName` vari
 	}
 ```
 
-On request like "http://mywebsite.com/user/edit/15", `id` variable will contain '15' and will be of integer type.
+On request like "http://mywebsite.com/user/edit/15", `id` variable will contain `15` and will be of an integer type.
 
 #### Current supported variables types
 * `string`
