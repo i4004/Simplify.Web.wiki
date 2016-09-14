@@ -9,7 +9,7 @@ If a current request path is matched controller's path and request method (GET, 
 * `"/foo/bar/test/action/hello"` - you can define any route, which controller can handle, fo example: http://mywebsite.com/foo/bar/test/action/hello
 * `"foo"` - you can specify single path part without slash (http://mywebsite.com/foo)
 
-##### Multiple routes example
+#### Multiple routes example
 
 ```csharp
 	// Controller will process both HTTP GET and POST request with "/foo" path
@@ -32,7 +32,7 @@ In the controller routing you can specify a dynamic parts which will be parsed a
 
 `varname` - variable name, `vartype` variable type.
 
-##### Example
+#### Example
 
 ```csharp
 	[Get("/user/show/{userName}")]
