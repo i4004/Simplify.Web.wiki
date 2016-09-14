@@ -1,15 +1,15 @@
-In `Get`, `Post`, `Put` and `Delete` controller attributes you can specify a way how controller handles request path.
+In `Get`, `Post`, `Put` and `Delete` controller attributes you can specify a way how a controller handles request path.
 
-If current request path is matched controller's path and request method (GET, POST etc.) only then controller will be executed, otherwise controller with Http404 attribute will be executed or HTTP 404 will be returned (if there is not controller with Http404 attribute).
+If a current request path is matched controller's path and request method (GET, POST etc.) only then the controller will be executed, otherwise the controller with the Http404 attribute will be executed or HTTP 404 status will be returned to a client (if there is not controller with Http404 attribute).
 
 ### Basic routing
 
-* `"/"` - controller will process only default page requests, for example, if current URL is: http://mywebsite.com
-* `"/foo"` - controller will process only requests with `/foo` path, for example: http://mywebsite.com/foo
+* `"/"` - the controller will process only default page requests, for example, if current URL is: http://mywebsite.com
+* `"/foo"` - the controller will process only requests with `/foo` path, for example: http://mywebsite.com/foo
 * `"/foo/bar/test/action/hello"` - you can define any route, which controller can handle, fo example: http://mywebsite.com/foo/bar/test/action/hello
-* `"foo"` - you can specify paths without slash
+* `"foo"` - you can specify single path part without slash (http://mywebsite.com/foo)
 
-Multiple routes example:
+##### Multiple routes example
 
 ```csharp
 	// Controller will process both HTTP GET and POST request with "/foo" path
@@ -26,13 +26,13 @@ Multiple routes example:
 
 ### Controller dynamic parts
 
-In controller routing you can specify dynamic parts which will be parsed and converted to a variable, which then can be accessed via controller property `RouteParameters`:
+In the controller routing you can specify a dynamic parts which will be parsed and converted to a variable, which then can be accessed via the controller property `RouteParameters`:
 
 `"/foo/{varname}"` or `"/foo/{varname:vartype}"`
 
 `varname` - variable name, `vartype` variable type.
 
-Example:
+##### Example
 
 ```csharp
 	[Get("/user/show/{userName}")]
@@ -49,7 +49,7 @@ Example:
 
 On request like "http://mywebsite.com/user/show/foouser", `currentUserName` variable will contain 'foouser'.
 
-#### Specifying variable type:
+### Specifying variable type
 
 ```csharp
 	[Get("/user/edit/{id:int}")]
@@ -65,19 +65,23 @@ On request like "http://mywebsite.com/user/show/foouser", `currentUserName` vari
 
 On request like "http://mywebsite.com/user/edit/15", `id` variable will contain '15' and will be of integer type.
 
-Current supported variables types is:
+#### Current supported variables types
 * `string`
 * `int`
 * `decimal`
+* `bool`
+* `string[]`
+* `int[]`
+* `decimal[]`
+* `bool[]`
 
-If variables type is not specified, then it will be parsed as `string`.`	`
+If the variables type is not specified, then it will be parsed as a `string`.
 
-If variable type is not matched with actual value, for example: controller path is `"/user/edit/{id:int}"`, actual URL: `"http://mywebsite.com/user/edit/foo"`
-', then a controller with Http404 attribute will be executed (or HTTP 404 error returned).
+If the variable type is not matched with an actual value, for example, controller path is `"/user/edit/{id:int}"`, actual URL is `"http://mywebsite.com/user/edit/foo"`, then a controller with Http404 attribute will be executed (or HTTP 404 error returned to a client).
 
-You can specify multiple dynamic parts in any ways, examples:
+You can specify multiple dynamic parts in any ways:
 
 * `"/foo/{myvar}/bar/{myvar2:int}"`
 * `"/foo/bar/{myvar}/{myvar2:int}/{myvar3}"`
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Controllers-attributes) [Next page >>](https://github.com/i4004/AcspNet/wiki/Controllers-responses)
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Controllers-attributes) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Controllers-responses)
