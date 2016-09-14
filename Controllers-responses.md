@@ -1,11 +1,10 @@
-All default controllers responses can be found in `AcspNet.Responses` namespace.
-
+All default controllers responses can be found in `Simplify.Web.Responses` namespace.
 
 ### StaticTpl
 
-Loads specified template and puts it to data collector (template data will be added to `MainContent` variable of `DataCollector`).
+Loads specified template and puts it to the data collector (template data will be added to the `MainContent` variable of the `DataCollector`).
 
-StaticTpl(string templateFileName) - just loads and puts template data to `DataCollector`.
+* StaticTpl(string templateFileName) - just loads and puts template data to the `DataCollector`.
 
 ```csharp
 public override ControllerResponse Invoke()
@@ -14,8 +13,7 @@ public override ControllerResponse Invoke()
 }
 ```
 
-StaticTpl(string templateFileName, string title) - the same as above, but also adds a site title into `Title` variable of `DataCollector`.
-
+* StaticTpl(string templateFileName, string title) - the same as above, but also adds a site title into the `Title` variable of `DataCollector`.
 
 ```csharp
 public override ControllerResponse Invoke()
@@ -26,7 +24,7 @@ public override ControllerResponse Invoke()
 
 ### Tpl
 
-Puts a string into `MainContent` variable of `DataCollector`.
+Puts a string into the `MainContent` variable of the `DataCollector`.
 
 ```csharp
 public override ControllerResponse Invoke()
@@ -51,7 +49,7 @@ public override ControllerResponse Invoke()
 
 ### Ajax
 
-Sends specified string to client and HTML page will not be generated.
+Sends a string to a client and HTML page will not be generated.
 
 ```csharp
 public override ControllerResponse Invoke()
@@ -71,31 +69,9 @@ public override ControllerResponse Invoke()
 }
 ```
 
-### MessageBox
-
-Geneares message box HTML template and puts it into `MainContent` variable of `DataCollector`.
-
-```csharp
-public override ControllerResponse Invoke()
-{
-	return new MessageBox("Some message box text");
-}
-```
-
-### MessageBoxInline
-
-Geneares message box HTML template from inline message box templates files and sends it to client as `Ajax` controller response do.
-
-```csharp
-public override ControllerResponse Invoke()
-{
-	return new MessageBoxInline("Some message box text");
-}
-```
-
 ### Redirect
 
-Redirects client to specified URL or by specifying redirection type.
+Redirects the client to an URL or by specifying a redirection type.
 
 ```csharp
 public override ControllerResponse Invoke()
@@ -113,7 +89,7 @@ public override ControllerResponse Invoke()
 
 ### File
 
-Sends file to a client
+Sends a file to the client
 
 ```csharp
 public override ControllerResponse Invoke()
@@ -124,7 +100,7 @@ public override ControllerResponse Invoke()
 
 ### ViewModel<T>
 
-Serializes a view model and puts it into specified template, then that template will be put into `MainContent` variable of `DataCollector`.
+Serializes a view model and puts it into a template, then that template will be put into the `MainContent` variable of the `DataCollector`.
 
 ```csharp
 public class LoginViewModel
@@ -146,4 +122,4 @@ public override ControllerResponse Invoke()
 
 ```
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Controllers-routing) [Next page >>](https://github.com/i4004/AcspNet/wiki/Controllers-properties)
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Controllers-routing) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Controllers-properties)
