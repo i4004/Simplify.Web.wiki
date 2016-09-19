@@ -1,16 +1,16 @@
-You can configure AcspNet via `Web.config` or `App.config` configuration file
+You can configure Simplify.Web via `Web.config` or `App.config` configuration file.
 
-To configure, just simply create `AcspNetSettings`section in config file:
+To configure, just simply create `SimplifyWebSettings`section in your config file:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
 	<configSections>
-		<section name="AcspNetSettings" type="System.Configuration.NameValueSectionHandler, System, Version=1.0.5000.0,Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+		<section name="SimplifyWebSettings" type="System.Configuration.NameValueSectionHandler, System, Version=1.0.5000.0,Culture=neutral, PublicKeyToken=b77a5c561934e089" />
 	</configSections>
 
-	<AcspNetSettings>
-	</AcspNetSettings>
+	<SimplifyWebSettings>
+	</SimplifyWebSettings>
 </configuration>
 ```
 
@@ -20,7 +20,7 @@ To configure, just simply create `AcspNetSettings`section in config file:
 	<!-- Default web-site language (default value is: en) -->
 	<add key="DefaultLanguage" value="en" />
 
-	<!-- Indicates what if no language is specified in cookie (by LanguageManager class), then an user browser language will be set as current language for request (default value is: false) -->
+	<!-- Indicates what if no language is specified in cookie (by LanguageManager class), then a user browser language will be set as a current language for request (default value is: false) -->
 	<add key="AcceptBrowserLanguage" value="true" />
 
 	<!-- Default HTML templates path (default value is: Templates) -->
@@ -32,7 +32,7 @@ To configure, just simply create `AcspNetSettings`section in config file:
 	<!-- Default master template file name (default value is: Master.tpl) -->
 	<add key="DefaultMasterTemplateFileName" value="Master.tpl" />
 
-	<!-- Default main сontent variable name, variable to store current page data (default value is: MainContent) -->
+	<!-- Default main сontent variable name (variable to store current page data, default value is: MainContent) -->
 	<add key="DefaultMainContentVariableName" value="MainContent" />
 
 	<!-- Default site title variable name (default value is: Title) -->
@@ -44,7 +44,7 @@ To configure, just simply create `AcspNetSettings`section in config file:
 	<!-- Data path (default value is: App_Data) -->
 	<add key="DataPath" value="App_Data" />
 
-	<!-- Allowed static files paths (default value is: Styles, Scripts, Images, Content, fonts) -->
+	<!-- Allowed static files paths (default value is: styles, scripts, images, content, fonts) -->
 	<add key="StaticFilesPaths" value="Content, Scripts, Images" />
 
 	<!-- String table files (default value is: StringTable.xml) -->
@@ -61,6 +61,12 @@ To configure, just simply create `AcspNetSettings`section in config file:
 
 	<!-- Enables string table in-memory cache (default value is: false) -->
 	<add key="StringTableMemoryCache" value="true" />
+
+	<!-- Globally disables file read caching (default value is: false) -->
+	<add key="DisableFileReaderCache" value="true" />
+
+	<!-- Logs HTTP requests info to the console (default value is: false) -->
+	<add key="ConsoleTracing" value="true" />
 ```
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Working-with-templates) [Next page >>](https://github.com/i4004/AcspNet/wiki/Templates-variables)
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Working-with-templates) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Templates-variables)
