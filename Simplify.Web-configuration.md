@@ -14,7 +14,7 @@ To configure, just simply create `SimplifyWebSettings`section in your config fil
 </configuration>
 ```
 
-### Possible options:
+### Possible options
 
 ```xml
 	<!-- Default web-site language (default value is: en) -->
