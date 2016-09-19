@@ -1,8 +1,8 @@
 Views is a classes specifically designed to generated HTML content.
 
-Each user created view must be derived from `View` class.
+Each user created view must be derived from the `View` class.
 
-Views have limited amount of AcspNet modules, only modules useful for HTML content generation (to keep code [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design));
+Views have limited amount of accessible Simplify.Web modules: only modules useful for HTML content generation (to keep code [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design));
 
 #### Example
 
@@ -22,7 +22,7 @@ public class LoggedUserPanelView : View
 
 ### Accessing a views
 
-You can access other views from a view, to do that you should use `GetView<T>()` method.
+You can access other views from a view, to do that you should use the `GetView<T>()` method.
 
 ```csharp
 public class LoggedUserPanelView : View
@@ -38,4 +38,4 @@ public class LoggedUserPanelView : View
 }
 ```
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Controllers-model-binding) [Next page >>](https://github.com/i4004/AcspNet/wiki/Views-properties)
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Controllers-model-binding) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Views-properties)
