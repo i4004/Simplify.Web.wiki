@@ -11,6 +11,6 @@ In addition to [controllers responses](https://github.com/i4004/Simplify.Web/wik
 * [LanguageManager](https://github.com/i4004/Simplify.Web/wiki/Language-manager) - language manager, provides current language info, functionality to change current request/user language;
 * [Redirector](https://github.com/i4004/Simplify.Web/wiki/Redirector) - client redirector;
 * Html - Various HTML generation classes container
- - [ListsGenerator](https://github.com/i4004/Simplify.Web/wiki/Lists-generator) -  HTML ComboBox lists generator.
+ - [ListsGenerator](https://github.com/i4004/Simplify.Web/wiki/Lists-generator) - HTML ComboBox lists generator.
 
 [<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Controllers-responses) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Controllers-model-binding)
