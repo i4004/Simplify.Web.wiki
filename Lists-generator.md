@@ -7,7 +7,7 @@
 	{
 		public override ControllerResponse Invoke()
 		{
-			// This call will generate HTML "<option>" items list with months which you then can set in any your combo boxes
+			// This call will generate HTML "<option>" items list with months which you then can set in your combo boxes
 			var monthsList = Html.ListsGenerator.GenerateMonthsList();
 			someTpl.Set("Items", monthsList);
 			...
@@ -41,4 +41,4 @@
 </select>
 ```
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Message-box) [Next page >>](https://github.com/i4004/AcspNet/wiki/Dependency-Injection)
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Redirector) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Dependency-Injection)
