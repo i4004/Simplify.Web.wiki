@@ -1,6 +1,8 @@
-`StringTable` class loads and keeps a localizable table of strings (can be HTML content) from specified string table files (Can be set via [AcspNet configuration](https://github.com/i4004/AcspNet/wiki/AcspNet-configuration))
+`StringTable` class loads and keeps a localizable table of strings (can be HTML content) from specified string table files (Can be set via [Simplify.Web configuration](https://github.com/i4004/Simplify.Web/wiki/Simplify.Web-configuration))
 
-String table file example (StringTable.en.xml):
+String tables in-memory cache can be enabled via [Simplify.Web configuration](https://github.com/i4004/Simplify.Web/wiki/Simplify.Web-configuration).
+
+#### String table file example (StringTable.en.xml)
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
@@ -17,4 +19,4 @@ String table file example (StringTable.en.xml):
 </items>
 ```
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Data-collector) [Next page >>](https://github.com/i4004/AcspNet/wiki/File-reader)
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Data-collector) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/File-reader)
