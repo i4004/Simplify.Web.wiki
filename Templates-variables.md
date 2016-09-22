@@ -1,6 +1,6 @@
 You can use variables provided by the framework in any HTML templates:
 
-* `{SiteTitle}` - site title from string table
+* `{SiteTitle}` - site title from the string table
 
 * `{SV:SiteUrl}` - site url
 
