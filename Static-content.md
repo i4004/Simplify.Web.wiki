@@ -1,5 +1,5 @@
-Static content is a `*.css`, `*.js`, `*.jpg`, `*.png` or any files. They are accessing directly without any controllers processing.
+Static content is a `*.css`, `*.js`, `*.jpg`, `*.png` or any other files. They are accessing directly without any controllers processing.
 
-Static content should be places only in specified in [AcspNet configuration](https://github.com/i4004/AcspNet/wiki/AcspNet-configuration) static content folders.
+Static content should be places only in specified in [Simplify.Web configuration](https://github.com/i4004/Simplify.Web/wiki/Simplify.Web-configuration) static content folders.
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Templates-variables) [Next page >>](https://github.com/i4004/AcspNet/wiki/Template-factory)
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Templates-variables) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Template-factory)
