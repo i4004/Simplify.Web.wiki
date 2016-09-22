@@ -1,5 +1,7 @@
 You can use variables provided by the framework in any HTML templates:
 
+* `{SiteTitle}` - site title from string table
+
 * `{SV:SiteUrl}` - site url
 
 Example: will be `http://mysite.org` if current page link is `http://mysite.org/add/user`
@@ -13,7 +15,7 @@ will be empty if current page link is `http://somedomain.org/add/user`
 
 Example: will be `Templates` if `Environment.TemplatesPath` is `Templates`
 
-* `{SV:Style}` - templates location
+* `{SV:Style}` - current site style
 
 Example: will be `Main` if `Environment.SiteStyle` is `Main`
 
@@ -25,4 +27,12 @@ Example: will be `en` if `LanguageManager.Language` is `en`
 
 Example: will be `.en` if `LanguageManager.Language` is `en`
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/AcspNet-configuration) [Next page >>](https://github.com/i4004/AcspNet/wiki/Static-content)
+* `{SV:LanguageCultureName}` - Thread.CurrentThread.CurrentCulture culture name
+
+Example: `en-US`
+
+* `{SV:LanguageCultureNameExt}` - Thread.CurrentThread.CurrentCulture culture name with dot
+
+Example: will be `.en-US`
+
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Simplify.Web-configuration) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Static-content)
