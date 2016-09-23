@@ -14,15 +14,12 @@ public class MyControllerResponse : ControllerResponse
 }
 ```
 
-If your controller will return this controller response then `Process` method will be called by framework after controller execution, or on async controllers responses execution if your controller was an async controller.
-
-* Base controller response class have properties like controller do to access AcspNet modules like `DataCollector` or `AcspNetContext`, you can use them to do your actions;
-
-*  Additional module available to controller response is `ResponseWriter`, this module provides writing to response;
-
+* When a controller will return your controller response then `Process` method will be called by framework after controller execution, or on async controllers responses execution (if your controller was an async controller);
+* `ControllerResponse` hase the same properties like `Controller` base class to access Simplify.Web modules like `DataCollector` or `WebContext`, you can use them to do your actions;
+* Additional module available to controller response is `ResponseWriter`, this module provides writing to HTTP response;
 *  `Process` method should return one of `ControllerResponseResult` enum types:
  - `Default` - default result, framework will process other controllers and generate a page;
  - `RawOutput` - indicates what subsequent controllers execution and page generation should be stopped (for example, if you are providing some custom output to client), no output data will be sent to client except your custom writing to response;
  - `Redirect` - indicates what controller response doing some client redirection, technically same as `RawOutput`.
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Custom-AcspNet-bootstrapper) [Next page >>](https://github.com/i4004/AcspNet/wiki/Mocking-controllers-and-views)
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Custom-Simplify.Web-bootstrapper) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Mocking-controllers-and-views)
