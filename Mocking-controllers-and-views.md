@@ -1,6 +1,6 @@
-Mocking of view and controllers available by default because all controller base properties are virtual, your can use mocking frameworks such as [Moq](https://github.com/Moq/moq4) to do mocking.
+Mocking of views and controllers available by default because all controller base properties are virtual, your can use mocking frameworks such as [Moq](https://github.com/Moq/moq4) to do mocking.
 
-### Mock example
+### Mocking example
 
 Testing what default controller returns `StaticTpl` with "Default" template name to load.
 
@@ -36,4 +36,4 @@ public class DefaultPageControllerTests
 }
 ```
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Custom-controller-response) [Next page >>](https://github.com/i4004/AcspNet/wiki/Authentication)
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Custom-controller-response) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Authentication)
