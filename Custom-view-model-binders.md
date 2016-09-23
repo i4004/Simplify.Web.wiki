@@ -9,7 +9,7 @@ public class Startup
 
 		HttpModelHandler.RegisterModelBinder<MyModelBinder>();
 
-		app.UseAcspNet();
+		app.UseSimplifyWeb();
 	}
 }
 ```
@@ -37,11 +37,11 @@ public class Startup
 		HttpModelHandler.ModelBindersTypes.Clear();
 		HttpModelHandler.RegisterModelBinder<MyModelBinder>();
 
-		app.UseAcspNet();
+		app.UseSimplifyWeb();
 	}
 }
 ```
 
-One example of custom model binder is [JsonModelBinder](https://github.com/i4004/AcspNet/blob/master/src/Extensions/AcspNet.Json/ModelBinding/Binders/JsonModelBinder.cs).
+One example of custom model binder is [JsonModelBinder](https://github.com/i4004/Simplify.Web.Json/blob/master/Simplify.Web.Json/ModelBinding/Binders/JsonModelBinder.cs).
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Authentication) [Next page >>](https://github.com/i4004/AcspNet/wiki/Custom-view-model-validators)
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Authentication) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Custom-view-model-validators)
