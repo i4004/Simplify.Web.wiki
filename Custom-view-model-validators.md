@@ -1,4 +1,4 @@
-The model validators is working the same as binders.
+The model validators are working the same as binders.
 
 To use custom model validator you should register it using `HttpModelHandler.RegisterModelValidator`, it will be added to validators pipeline.
 
@@ -11,7 +11,7 @@ public class Startup
 
 		HttpModelHandler.RegisterModelValidator<MyModelValidator>();
 
-		app.UseAcspNet();
+		app.UseSimplifyWeb();
 	}
 }
 ```
@@ -39,9 +39,9 @@ public class Startup
 		HttpModelHandler.ModelValidatorsTypes.Clear();
 		HttpModelHandler.RegisterModelValidator<MyModelValidator>();
 
-		app.UseAcspNet();
+		app.UseSimplifyWeb();
 	}
 }
 ```
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Custom-view-model-binders)
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Custom-view-model-binders)
