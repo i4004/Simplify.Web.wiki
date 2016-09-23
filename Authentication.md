@@ -1,5 +1,7 @@
-AcspNet uses default Microsoft OWIN authentication modules which is using `IOwinContext.Authentication`.
+Simplify.Web uses default Microsoft OWIN authentication modules which is using `IOwinContext.Authentication`.
 
-[Example of using cookie authentication](https://github.com/i4004/AcspNet/blob/master/src/Examples/AcspNet.Examples.SelfHosted/Startup.cs)
+### Example of using cookie authentication
 
-[<< Previous page](https://github.com/i4004/AcspNet/wiki/Mocking-controllers-and-views) [Next page >>](https://github.com/i4004/AcspNet/wiki/Custom-view-model-binders)
+[Cookie authentication registration](https://github.com/i4004/Simplify.Web/blob/master/src/Examples/Simplify.Web.Examples.SelfHosted/Startup.cs), [user login](https://github.com/i4004/Simplify.Web/blob/master/src/Examples/Simplify.Web.Examples.SelfHosted/Controllers/Accounts/LoginController.cs)
+
+[<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Mocking-controllers-and-views) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Custom-view-model-binders)
