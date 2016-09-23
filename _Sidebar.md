@@ -45,7 +45,7 @@
 1. [Windows-service hosting example](https://github.com/i4004/Simplify.Web/tree/master/src/Examples/Simplify.Web.Examples.WindowsService)
 
 ## Extensions
-1. [[Simplify.Web.Json]]
-1. [[Simplify.Web.Multipart]]
-1. [[Simplify.Web.MessageBox]]
-1. [[Owin.Security.AesDataProtectorProvider]]
+1. [Simplify.Web.Json](https://github.com/i4004/Simplify.Web.Json)
+1. [Simplify.Web.Multipart](https://github.com/i4004/Simplify.Web.Multipart)
+1. [Simplify.Web.MessageBox](https://github.com/i4004/Simplify.Web.MessageBox)
+1. [Owin.Security.AesDataProtectorProvider](https://github.com/i4004/Owin.Security.AesDataProtectorProvider)
