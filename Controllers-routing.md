@@ -1,4 +1,4 @@
-In `Get`, `Post`, `Put`, 'Patch' and `Delete` controller attributes you can specify a way how a controller handles request path.
+In `Get`, `Post`, `Put`, `Patch` and `Delete` controller attributes you can specify a way how a controller handles request path.
 
 If a current request path is matched controller's path and request method (GET, POST etc.) only then the controller will be executed, otherwise the controller with the Http404 attribute will be executed or HTTP 404 status will be returned to a client (if there is not controller with Http404 attribute).
 
