@@ -13,7 +13,7 @@ All controllers attributes can be found in `Simplify.Web.Attributes` namespace.
 ### Special attributes
 
 * `[Authorize]` - indicates what controller requires user to be authenticated, otherwise client will be redirected to login page;
-* `[Authorize("Role1", "Role2")]` or `[Authorize("Role1, Role2")]` - authorize attribute with specifying user roles, only users with speicfied roles can access controller, otherwise HTTP 403 error will be returned (or controller with Http403 attribute will be called, if it is present. Example: `[Authorize(nameof(Privilege.DepartmentsManagement), nameof(Privilege.UsersManagement))]`
+* `[Authorize("Role1", "Role2")]` or `[Authorize("Role1, Role2")]` - authorize attribute with specifying user roles, only users with one of the speicfied roles can access controller, otherwise HTTP 403 error will be returned (or controller with Http403 attribute will be called, if it is present. Example: `[Authorize(nameof(Privilege.DepartmentsManagement), nameof(Privilege.UsersManagement))]`
 
 * `[Priority(1)]` - sets controller invoke priority, controllers will be sorted and invoked according to their priority number (controllers with lower number will be invoked before controllers with higher number), default controller priority is: 0.
 
