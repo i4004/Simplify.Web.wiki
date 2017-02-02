@@ -1,6 +1,6 @@
 ### Uses [MVC pattern](https://en.wikipedia.org/wiki/Model-view-controller)
 * It has controllers (which processes HTTP request);
-* Views (which generates page contents (not needed for small pages, because [StaticTpl](https://github.com/i4004/Simplify.Web/blob/master/src/Simplify.Web/Responses/StaticTpl.cs) controller response or [Tpl](https://github.com/i4004/Simplify.Web/blob/master/src/Simplify.Web/Responses/Tpl.cs) controller response can be used));
+* Views (which generates page content (not needed for small pages, because [StaticTpl](https://github.com/i4004/Simplify.Web/blob/master/src/Simplify.Web/Responses/StaticTpl.cs) controller response or [Tpl](https://github.com/i4004/Simplify.Web/blob/master/src/Simplify.Web/Responses/Tpl.cs) controller response can be used));
 * Model - your entity classes.
 
 ### Uses [MVVM pattern](https://en.wikipedia.org/wiki/Model_View_ViewModel)
