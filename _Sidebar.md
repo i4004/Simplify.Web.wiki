@@ -2,17 +2,17 @@
 1. [[Getting Started]]
 2. [[Main Simplify.Web principles]]
 3. **Simplify.Web controllers**
-    - [[Controllers basics]]
+- [[Controllers basics]]
     - [[Controllers attributes]]
     - [[Controllers routing]]
     - [[Controllers responses]]
     - [[Controllers properties]]
     - [[Controllers model binding]]
 4. **Simplify.Web views**
- - [[Views basics]]
- - [[Views properties]]
+    - [[Views basics]]
+    - [[Views properties]]
 5. **Simplify.Web templates**
- - [[Working with templates]]
+    - [[Working with templates]]
 6. [[Simplify.Web configuration]]
 7. [[Templates variables]]
 8. [[Static content]]
@@ -27,7 +27,7 @@
 1. [[Language manager]]
 1. [[Redirector]]
 1. **HTML**
- - [[Lists generator]]
+    - [[Lists generator]]
 
 ## Extra
 1. [[Dependency Injection]]
