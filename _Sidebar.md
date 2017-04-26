@@ -1,7 +1,7 @@
 ## Main info
 1. [[Getting Started]]
-1. [[Main Simplify.Web principles]]
-1. **Simplify.Web controllers**
+2. [[Main Simplify.Web principles]]
+3. **Simplify.Web controllers**
  - [[Controllers basics]]
  - [[Controllers attributes]]
  - [[Controllers routing]]
