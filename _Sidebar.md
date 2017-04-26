@@ -2,12 +2,12 @@
 1. [[Getting Started]]
 2. [[Main Simplify.Web principles]]
 3. **Simplify.Web controllers**
-  - [[Controllers basics]]
-  - [[Controllers attributes]]
-  - [[Controllers routing]]
-  - [[Controllers responses]]
-  - [[Controllers properties]]
-  - [[Controllers model binding]]
+    - [[Controllers basics]]
+    - [[Controllers attributes]]
+    - [[Controllers routing]]
+    - [[Controllers responses]]
+    - [[Controllers properties]]
+    - [[Controllers model binding]]
 4. **Simplify.Web views**
  - [[Views basics]]
  - [[Views properties]]
