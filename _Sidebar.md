@@ -8,14 +8,14 @@
   - [[Controllers responses]]
   - [[Controllers properties]]
   - [[Controllers model binding]]
-1. **Simplify.Web views**
+4. **Simplify.Web views**
  - [[Views basics]]
  - [[Views properties]]
-1. **Simplify.Web templates**
+5. **Simplify.Web templates**
  - [[Working with templates]]
-1. [[Simplify.Web configuration]]
-1. [[Templates variables]]
-1. [[Static content]]
+6. [[Simplify.Web configuration]]
+7. [[Templates variables]]
+8. [[Static content]]
 
 ## Modules
 1. [[Template factory]]
