@@ -1,4 +1,4 @@
-To create your first Simplify.Web application you can install the [VS 2017 Pacckage](https://marketplace.visualstudio.com/vsgallery/65202090-fe7b-409c-b33d-cc307da87297) or [VS 2013-2015 Package](https://visualstudiogallery.msdn.microsoft.com/e5283471-281b-4485-bb7f-ebde9224b373) from the visual studio online gallery,
+To create your first Simplify.Web application you can install the [VS 2017 Pacckage (latest Simplify.Web)](https://marketplace.visualstudio.com/vsgallery/65202090-fe7b-409c-b33d-cc307da87297) or [VS 2013-2015 Package (Simplify.Web 1.1)](https://visualstudiogallery.msdn.microsoft.com/e5283471-281b-4485-bb7f-ebde9224b373) from the visual studio online gallery,
 and then just use the respective project templates:
 
 ![New project window](https://github.com/i4004/Simplify.Web/wiki/images/getting-started-1.png)
