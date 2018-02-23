@@ -14,7 +14,7 @@ Simplify.Web has 4 types of controllers base classes:
 * Should return instance of any class derived from [ControllerResponse](https://github.com/i4004/Simplify.Web/blob/master/src/Simplify.Web/ControllerResponse.cs) class or return null;
  * Classes derived from `ControllerResponse` can do some actions, for example: put template data to [DataCollector](https://github.com/i4004/Simplify.Web/blob/master/src/Simplify.Web/Modules/Data/DataCollector.cs) (main class for page HTML data collection) or redirect client to another page;
 * If controller does not have any attributes, then it will run on each HTTP reqest;
-* To set controller for handling only specific action and request type you can use controller attributes from [AcspNet.Attributes](https://github.com/i4004/Simplify.Web/tree/master/src/Simplify.Web/Attributes) namespace.
+* To set controller for handling only specific action and request type you can use controller attributes from [Simplify.Web.Attributes](https://github.com/i4004/Simplify.Web/tree/master/src/Simplify.Web/Attributes) namespace.
 
 [Here](https://github.com/i4004/Simplify.Web/wiki/Controllers-responses) is the list, description and examples of available controller responses.
 
