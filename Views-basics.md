@@ -2,7 +2,8 @@ Views is a classes specifically designed to generated HTML content.
 
 Each user created view must be derived from the `View` class.
 
-Views have limited amount of accessible Simplify.Web modules: only modules useful for HTML content generation (to keep code [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design));
+Views have limited amount of accessible Simplify.Web modules: only modules useful for HTML content generation (to keep code [SOLID](https://en.wikipedia.org/wiki/SOLID)).
+
 
 #### Example
 
