@@ -2,6 +2,6 @@ Simplify.Web uses default Microsoft OWIN authentication modules which is using `
 
 ### Example of using cookie authentication
 
-[Cookie authentication registration](https://github.com/i4004/Simplify.Web/blob/master/src/Examples/Simplify.Web.Examples.SelfHosted/Startup.cs), [user login](https://github.com/i4004/Simplify.Web/blob/master/src/Examples/Simplify.Web.Examples.SelfHosted/Controllers/Accounts/LoginController.cs)
+[Cookie authentication registration](https://github.com/i4004/Simplify.Web/blob/master/src/SampleApps/SampleApp.SelfHosted/Startup.cs), [user login](https://github.com/i4004/Simplify.Web/blob/master/src/SampleApps/SampleApp.SelfHosted/Controllers/Accounts/LoginController.cs)
 
 [<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Mocking-controllers-and-views) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Custom-view-model-binders)
