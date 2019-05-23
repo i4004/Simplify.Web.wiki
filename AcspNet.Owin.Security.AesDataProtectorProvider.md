@@ -1,6 +1,6 @@
 `AcspNet.Owin.Security.AesDataProtectorProvider` - is a AES cryptic provider for OWIN autnetication middlewares.
 
-Available at NuGet as [binary package](https://www.nuget.org/packages/AcspNet.Owin.Security.AesDataProtectorProvider/)
+Available at NuGet as [binary package](https://www.nuget.org/packages/Owin.Security.AesDataProtectorProvider/)
 
 ### Registration
 
