@@ -26,7 +26,7 @@ Simplify.Web has 4 types of controllers base classes:
 
 [Here](https://github.com/i4004/Simplify.Web/wiki/Controllers-attributes) is the list, description and examples of available controller attributes.
 
-## Example of a controller which serializes collection to a JSON string thereby skipping backend templates generation
+## Example of a controller which serializes collection to a JSON string thereby skipping backend page generation
 
 ```csharp
 [Get("api/weatherTypes")]

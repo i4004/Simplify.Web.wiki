@@ -25,7 +25,7 @@
     * If controller returns `Redirect`, `Ajax`, `Json`, `StatusCode` responses then the 5 and 6 step will be skipped;
     * If current request is a request for static file and it is available for process (exists), then it will be processed by static files request handler and the 2 step and above will be skipped. This behavior can be changed depending on how you setup your application. For example, you can enable Kestrel or IIS static files handler, then Simplify.Web will not process static files.
 
-## Simplify.Web as an API middleware
+## Simplify.Web as an API backend
 
 If all you controllers will use only non-template responses (such as `Json`, `Ajax`, `StatusCode`, `Redirect` etc.) then templating engine (and all required files fot that, such as `Master.tpl`) can be skipped completely.
 
