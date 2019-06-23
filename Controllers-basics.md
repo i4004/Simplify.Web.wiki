@@ -1,38 +1,71 @@
+# Controllers basics
+
 Simplify.Web has 4 types of controllers base classes:
 
 * `Controller` - general controller, processes HTTP request;
 * `AsyncController` - the same as `Controller` class, but can process request asynchronously (can contain await operations and return Task);
 * `Controller<T>` - the same as `Controller` class, but can get view model from HTTP request;
- * `T` - is a type of view model;
- * View model can be accessed via controller `T Model` property;
- * View model will be parsed from request only on `T Model` first access.
+* `T` - is a type of view model;
+* View model can be accessed via controller `T Model` property;
+* View model will be parsed from request only on `T Model` first access.
 * `AsyncController<T>` - the same as `Controller<T>` but can process request asynchronously.
 
 ## The controller structure
+
 * User created controller must be derived from one of the controller base classes specified above;
 * Should contain `Invoke` method (executes on request process);
 * Should return instance of any class derived from [ControllerResponse](https://github.com/i4004/Simplify.Web/blob/master/src/Simplify.Web/ControllerResponse.cs) class or return null;
- * Classes derived from `ControllerResponse` can do some actions, for example: put template data to [DataCollector](https://github.com/i4004/Simplify.Web/blob/master/src/Simplify.Web/Modules/Data/DataCollector.cs) (main class for page HTML data collection) or redirect client to another page;
-* If controller does not have any attributes, then it will run on each HTTP reqest;
+* Classes derived from `ControllerResponse` can do some actions, for example:
+  * Put template data to [DataCollector](https://github.com/i4004/Simplify.Web/blob/master/src/Simplify.Web/Modules/Data/DataCollector.cs) (main class for page HTML data collection);
+  * Return some JSON data using `Json` response;
+  * Redirect client to another page.
+* If controller does not have any attributes, then it will run on each HTTP request;
 * To set controller for handling only specific action and request type you can use controller attributes from [Simplify.Web.Attributes](https://github.com/i4004/Simplify.Web/tree/master/src/Simplify.Web/Attributes) namespace.
 
 [Here](https://github.com/i4004/Simplify.Web/wiki/Controllers-responses) is the list, description and examples of available controller responses.
 
 [Here](https://github.com/i4004/Simplify.Web/wiki/Controllers-attributes) is the list, description and examples of available controller attributes.
 
-#### Example of a controller which loads a `Navbar.tpl` template file and puts it to the `DataCollector` `Navbar` variable.
+## Example of a controller which serializes collection to a JSON string thereby skipping backend templates generation
+
+```csharp
+[Get("api/weatherTypes")]
+public class SampleDataController : Controller
+{
+    private static readonly string[] Summaries =
+    {
+        "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
+    };
+
+    public override ControllerResponse Invoke()
+    {
+        try
+        {
+            return new Json(items);
+        }
+        catch (Exception e)
+        {
+            Console.WriteLine(e);
+
+            return StatusCode(500);
+        }
+    }
+}
+```
+
+## Example of a controller which loads a `Navbar.tpl` template file and puts it to the `DataCollector` `Navbar` variable
 
 ```csharp
 public class NavbarController :Controller
 {
-	public override ControllerResponse Invoke()
-	{
-		return new InlineTpl("Navbar", TemplateFactory.Load("Navbar"));
-	}
+    public override ControllerResponse Invoke()
+    {
+        return new InlineTpl("Navbar", TemplateFactory.Load("Navbar"));
+    }
 }
 ```
 
-#### Example of a controller which loads an `About.tpl` template file and puts it to the  `DataCollector` `MainContent` variable.
+## Example of a controller which loads an `About.tpl` template file and puts it to the  `DataCollector` `MainContent` variable
 
 _This controller runs only on HTTP GET request with `about` action like: `http://mysite.com/about`_
 
@@ -40,10 +73,10 @@ _This controller runs only on HTTP GET request with `about` action like: `http:/
 [Get("about")]
 public class AboutController : Controller
 {
-	public override ControllerResponse Invoke()
-	{
-		return new StaticTpl("Static/About");
-	}
+    public override ControllerResponse Invoke()
+    {
+        return new StaticTpl("Static/About");
+    }
 }
 ```
 
@@ -54,10 +87,10 @@ Async controllers must return `Task<ControllerResponse>` instead of just `Contro
 ```csharp
 public class NavbarController : AsyncController
 {
-	public async override Task<ControllerResponse> Invoke()
-	{
-		return new InlineTpl("Navbar", await TemplateFactory.LoadAsync("Navbar"));
-	}
+    public async override Task<ControllerResponse> Invoke()
+    {
+        return new InlineTpl("Navbar", await TemplateFactory.LoadAsync("Navbar"));
+    }
 }
 ```
 
@@ -71,11 +104,11 @@ To access a view from a controller you should use `GetView<T>()` method.
 ```csharp
 public class MyController : Controller
 {
-	public override ControllerResponse Invoke()
-	{
-		var view = GetView<LoginView>();
-		...
-	}
+    public override ControllerResponse Invoke()
+    {
+        var view = GetView<LoginView>();
+        ...
+    }
 }
 ```
 
