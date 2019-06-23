@@ -41,13 +41,6 @@
 1. [[Custom view model binders]]
 1. [[Custom view model validators]]
 
-## Examples
-
-1. [Self-hosted example](https://github.com/i4004/Simplify.Web/tree/master/src/Examples/Simplify.Web.Examples.SelfHosted)
-1. [Katana (ASP.NET/IIS) hosting example](https://github.com/i4004/Simplify.Web/tree/master/src/Examples/Simplify.Web.Examples.Katana)
-1. [NOWIN web-server usage example](https://github.com/i4004/Simplify.Web/tree/master/src/Examples/Simplify.Web.Examples.Nowin)
-1. [Windows-service hosting example](https://github.com/i4004/Simplify.Web/tree/master/src/Examples/Simplify.Web.Examples.WindowsService)
-
 ## Extensions
 
 1. [Simplify.Web.Json](https://github.com/i4004/Simplify.Web.Json)
