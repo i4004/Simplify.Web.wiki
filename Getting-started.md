@@ -19,7 +19,7 @@ Use the short name to create a project based on selected template:
 dotnet new sweb.angular -n HelloWorldApplication
 ```
 
-Then just run it(it will download required nuget and npm packages at first build).
+Then just run it (it will download required nuget and npm packages at first build).
 
 ## Examples
 
