@@ -1,3 +1,5 @@
+# Working with templates
+
 To work with a HTML templates (load and do some data insertion) you should use the [TemplateFactory](https://github.com/i4004/Simplify.Web/wiki/Template-factory) property of a controller or view property base class.
 
 Template is a `*.tpl` file what contains partial or full HTML content (actually can be any text data).

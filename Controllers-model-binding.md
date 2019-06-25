@@ -1,46 +1,51 @@
+# Controllers model binding
+
 View model can be serialized from a HTTP GET request query string or a POST data and then used in the controller.
 To do this, you should use `Controller<T>` or `AsyncController<T>` base classes for your controller, and then specify a model type in type parameter `T`.
 
-### Example
+## Example
 
-#### View model class
+### View model class
+
 ```csharp
 public class LoginViewModel
 {
-	[Required]
-	public string UserName { get; set; }
+    [Required]
+    public string UserName { get; set; }
 
-	[Required]
-	public string Password { get; set; }
+    [Required]
+    public string Password { get; set; }
 
-	public bool RememberMe { get; set; }
+    public bool RememberMe { get; set; }
 }
 ```
 
-#### Controller
+### Controller
+
 ```csharp
 public class LoginController : Controller<LoginViewModel>
 {
-	public override ControllerResponse Invoke()
-	{
-		// Accessing serialized model
-		if (Model.Password == ... && Model.UserName == ...)
-		{
-			...
-		}
+    public override ControllerResponse Invoke()
+    {
+        // Accessing serialized model
+        if (Model.Password == ... && Model.UserName == ...)
+        {
+            ...
+        }
 
-		...
-	}
+        ...
+    }
 }
 ```
 
-#### Form
+### Form
+
 ```html
 <form method="post">
-	<input type="text" name="UserName" />
-	<input type="Password" name="Password" />
-	<input type="checkbox" name="RememberMe"/> Remember me
-	<button type="submit">Login</button>
+    <input type="text" name="UserName" />
+    <input type="Password" name="Password" />
+    <input type="checkbox" name="RememberMe"/> Remember me
+    <button type="submit">Login</button>
 </form>
 ```
 

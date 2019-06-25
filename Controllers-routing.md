@@ -1,30 +1,32 @@
-In `Get`, `Post`, `Put`, `Patch` and `Delete` controller attributes you can specify a way how a controller handles request path.
+# Controllers routing
+
+In the `Get`, `Post`, `Put`, `Patch` and `Delete` controller attributes you can specify a way how a controller handles request path.
 
 If a current request path is matched controller's path and request method (GET, POST etc.) only then the controller will be executed, otherwise the controller with the Http404 attribute will be executed or HTTP 404 status will be returned to a client (if there is not controller with Http404 attribute).
 
-### Basic routing
+## Basic routing
 
 * `"/"` - the controller will process only default page requests, for example, if current URL is: http://mywebsite.com
 * `"/foo"` - the controller will process only requests with `/foo` path, for example: http://mywebsite.com/foo
 * `"/foo/bar/test/action/hello"` - you can define any route, which controller can handle, fo example: http://mywebsite.com/foo/bar/test/action/hello
 * `"foo"` - you can specify single path part without slash (http://mywebsite.com/foo)
 
-#### Multiple routes example
+### Multiple routes example
 
 ```csharp
-	// Controller will process both HTTP GET and POST request with "/foo" path
-	[Get("foo")]
-	[Post("foo")]
-	public class FooController : Controller
-	{
-		public override ControllerResponse Invoke()
-		{
-			return new StaticTpl("Foo");
-		}
-	}
+    // Controller will process both HTTP GET and POST request with "/foo" path
+    [Get("foo")]
+    [Post("foo")]
+    public class FooController : Controller
+    {
+        public override ControllerResponse Invoke()
+        {
+            return StaticTpl("Foo");
+        }
+    }
 ```
 
-### Controller dynamic parts
+## Controller dynamic parts
 
 In the controller routing you can specify a dynamic parts which will be parsed and converted to a variable, which then can be accessed via the controller property `RouteParameters`:
 
@@ -32,40 +34,41 @@ In the controller routing you can specify a dynamic parts which will be parsed a
 
 `varname` - variable name, `vartype` variable type.
 
-#### Example
+### Example
 
 ```csharp
-	[Get("/user/show/{userName}")]
-	public class EditUserController : Controller
-	{
-		public override ControllerResponse Invoke()
-		{
-			// Getting parsed user name
-			var currentUserName = RouteParameters.userName;
-			...
-		}
-	}
+    [Get("/user/show/{userName}")]
+    public class EditUserController : Controller
+    {
+        public override ControllerResponse Invoke()
+        {
+            // Getting parsed user name
+            var currentUserName = RouteParameters.userName;
+            ...
+        }
+    }
 ```
 
 On request like "http://mywebsite.com/user/show/foouser", `currentUserName` variable will contain `foouser`.
 
-### Specifying variable type
+## Specifying variable type
 
 ```csharp
-	[Get("/user/edit/{id:int}")]
-	public class EditUserController : Controller
-	{
-		public override ControllerResponse Invoke()
-		{
-			var id = RouteParameters.id;
-			...
-		}
-	}
+    [Get("/user/edit/{id:int}")]
+    public class EditUserController : Controller
+    {
+        public override ControllerResponse Invoke()
+        {
+            var id = RouteParameters.id;
+            ...
+        }
+    }
 ```
 
 On request like "http://mywebsite.com/user/edit/15", `id` variable will contain `15` and will be of an integer type.
 
-#### Current supported variables types
+### Current supported variables types
+
 * `string`
 * `int`
 * `decimal`
