@@ -1,72 +1,70 @@
-You can configure Simplify.Web via `Web.config` or `App.config` configuration file.
+# Simplify.Web configuration
 
-To configure, just simply create `SimplifyWebSettings`section in your config file:
+You can configure Simplify.Web via `appsettings.json` (be default) configuration file.
 
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<configuration>
-	<configSections>
-		<section name="SimplifyWebSettings" type="System.Configuration.NameValueSectionHandler, System, Version=1.0.5000.0,Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-	</configSections>
+To configure, just simply create `SimplifyWebSettings` section in your config file:
 
-	<SimplifyWebSettings>
-	</SimplifyWebSettings>
-</configuration>
-```
+## Possible options
 
-### Possible options
+```json
+{
+    "SimplifyWebSettings":
+    {
+        // Default web-site language (default value is: en)
+        "DefaultLanguage": "en",
 
-```xml
-	<!-- Default web-site language (default value is: en) -->
-	<add key="DefaultLanguage" value="en" />
+        // Indicates what if no language is specified in cookie (by LanguageManager class), then a user browser language will be set as a current language for request (default value is: false)
+        "AcceptBrowserLanguage": true,
 
-	<!-- Indicates what if no language is specified in cookie (by LanguageManager class), then a user browser language will be set as a current language for request (default value is: false) -->
-	<add key="AcceptBrowserLanguage" value="true" />
+        // Default HTML templates path (default value is: Templates)
+        "DefaultTemplatesPath": "MyTemplates/Templates",
 
-	<!-- Default HTML templates path (default value is: Templates) -->
-	<add key="DefaultTemplatesPath" value="MyTemplates/Templates" />
+        // Indicates what HTML templates files should be loaded from assembly instead of templates folder (default value is: false)
+        "LoadTemplatesFromAssembly": true,
 
-	<!-- Indicates what HTML templates files should be loaded from assembly instead of templates folder (default value is: false) -->
-	<add key="LoadTemplatesFromAssembly" value="true" />
+        // Default master template file name (default value is: Master.tpl)
+        "DefaultMasterTemplateFileName": "Master.tpl",
 
-	<!-- Default master template file name (default value is: Master.tpl) -->
-	<add key="DefaultMasterTemplateFileName" value="Master.tpl" />
+        // Default main content variable name (variable to store current page data, default value is: MainContent)
+        "DefaultMainContentVariableName": "MainContent",
 
-	<!-- Default main сontent variable name (variable to store current page data, default value is: MainContent) -->
-	<add key="DefaultMainContentVariableName" value="MainContent" />
+        // Default site title variable name (default value is: Title)
+        "DefaultTitleVariableName": "Title",
 
-	<!-- Default site title variable name (default value is: Title) -->
-	<add key="DefaultTitleVariableName" value="Title" />
+        // Default site style name (default value is: Main)
+        "DefaultStyle": "Main",
 
-	<!-- Default site style name (default value is: Main) -->
-	<add key="DefaultStyle" value="Main" />
+        // Data path (default value is: App_Data)
+        "DataPath": "App_Data",
 
-	<!-- Data path (default value is: App_Data) -->
-	<add key="DataPath" value="App_Data" />
+       // Indicates whether Simplify.Web static files processing is enabled or controllers requests should be processed only (default value is: true)
+      "StaticFilesEnabled": true,
 
-	<!-- Allowed static files paths (default value is: styles, scripts, images, content, fonts) -->
-	<add key="StaticFilesPaths" value="Content, Scripts, Images" />
+        // Allowed static files paths (default value is: styles, scripts, images, content, fonts)
+        "StaticFilesPaths": "Content, Scripts, Images",
 
-	<!-- String table files (default value is: StringTable.xml) -->
-	<add key="StringTableFiles" value="Titles.xml, Messages.xml" />
+        // String table files (default value is: StringTable.xml)
+        "StringTableFiles": "Titles.xml, Messages.xml",
 
-	<!-- Indicates what framework should not automatically set a site title (defaut value is: false) -->
-	<add key="DisableAutomaticSiteTitleSet" value="true" />
+        // Indicates what framework should not automatically set a site title (default value is: false)
+        "DisableAutomaticSiteTitleSet": true,
 
-	<!-- Indicates what exception details should not be shown in case when framework catches and displays any exception (default value is: false) -->
-	<add key="HideExceptionDetails" value="true" />
+        // Indicates what exception details should not be shown in case when framework catches and displays any exception (default value is: false)
+        "HideExceptionDetails": true,
 
-	<!-- Enables HTML templates in-memory cache (default value is: false) -->
-	<add key="TemplatesMemoryCache" value="true" />
+        // Enables HTML templates in-memory cache (default value is: false)
+        "TemplatesMemoryCache": true,
 
-	<!-- Enables string table in-memory cache (default value is: false) -->
-	<add key="StringTableMemoryCache" value="true" />
+        // Enables string table in-memory cache (default value is: false)
+        "StringTableMemoryCache": true,
 
-	<!-- Globally disables file read caching (default value is: false) -->
-	<add key="DisableFileReaderCache" value="true" />
+        // Globally disables file read caching (default value is: false)
+        "DisableFileReaderCache": true,
 
-	<!-- Logs HTTP requests info to the console (default value is: false) -->
-	<add key="ConsoleTracing" value="true" />
+        // Logs HTTP requests info to the console (default value is: false)
+        "ConsoleTracing": true
+    }
+}
 ```
 
 [<< Previous page](https://github.com/i4004/Simplify.Web/wiki/Working-with-templates) [Next page >>](https://github.com/i4004/Simplify.Web/wiki/Templates-variables)
