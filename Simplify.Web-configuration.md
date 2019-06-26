@@ -6,7 +6,7 @@ To configure, just simply create `SimplifyWebSettings` section in your config fi
 
 ## Possible options
 
-```json
+```js
 {
     "SimplifyWebSettings":
     {
@@ -38,7 +38,7 @@ To configure, just simply create `SimplifyWebSettings` section in your config fi
         "DataPath": "App_Data",
 
        // Indicates whether Simplify.Web static files processing is enabled or controllers requests should be processed only (default value is: true)
-      "StaticFilesEnabled": true,
+        "StaticFilesEnabled": true,
 
         // Allowed static files paths (default value is: styles, scripts, images, content, fonts)
         "StaticFilesPaths": "Content, Scripts, Images",
