@@ -1,3 +1,5 @@
+# Templates variables
+
 You can use variables provided by the framework in any HTML templates:
 
 * `{SiteTitle}` - site title from the string table
