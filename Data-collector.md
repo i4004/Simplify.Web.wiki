@@ -1,3 +1,5 @@
+# Data collector
+
 `DataCollector` is a class which combines all HTML page data together.
 
 * All user controllers should put HTML data to it;

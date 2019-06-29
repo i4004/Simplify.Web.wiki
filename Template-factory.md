@@ -1,3 +1,5 @@
+# Template factory
+
 `TemplateFactory` is a class for loading HTML templates.
 
 * You can load templates by `Load("template name")` or `LoadAsync("template name")` methods;
