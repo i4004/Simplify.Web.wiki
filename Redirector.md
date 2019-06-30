@@ -1,8 +1,10 @@
+# Redirector
+
 `Redirector` is a class which providers a client redirection.
 
 You can redirect client to specified URL or by specifying a redirection type.
 
-### Available redirection types
+## Available redirection types
 
 * `RedirectUrl` - redirects client to a specified URL: `Redirector.Redirect(RedirectionType.RedirectUrl, "http://someurl")`;
 * `LoginReturnUrl` - redirects client to an URL stored on unauthorized page access after which client was redirect to login page;

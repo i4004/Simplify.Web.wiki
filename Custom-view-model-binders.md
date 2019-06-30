@@ -1,16 +1,18 @@
+# Custom view model binders
+
 To use custom model view binder you should register it using `HttpModelHandler.RegisterModelBinder`, it will be added to binders pipeline.
 
 ```csharp
 public class Startup
 {
-	public void Configuration(IAppBuilder app)
-	{
-		...
+    public void Configuration(IAppBuilder app)
+    {
+        ...
 
-		HttpModelHandler.RegisterModelBinder<MyModelBinder>();
+        HttpModelHandler.RegisterModelBinder<MyModelBinder>();
 
-		app.UseSimplifyWeb();
-	}
+        app.UseSimplifyWeb();
+    }
 }
 ```
 
@@ -19,10 +21,10 @@ Binder should be deriver from `IModelBinder` interface.
 ```csharp
 public class MyModelBinder : IModelBinder
 {
-	public void Bind<T>(ModelBinderEventArgs<T> args)
-	{
-		// deserialization logic
-	}
+    public void Bind<T>(ModelBinderEventArgs<T> args)
+    {
+        // deserialization logic
+    }
 }
 ```
 
@@ -31,14 +33,14 @@ If you just want to use your binder without default binders, then you should cle
 ```csharp
 public class Startup
 {
-	public void Configuration(IAppBuilder app)
-	{
-		...
-		HttpModelHandler.ModelBindersTypes.Clear();
-		HttpModelHandler.RegisterModelBinder<MyModelBinder>();
+    public void Configuration(IAppBuilder app)
+    {
+        ...
+        HttpModelHandler.ModelBindersTypes.Clear();
+        HttpModelHandler.RegisterModelBinder<MyModelBinder>();
 
-		app.UseSimplifyWeb();
-	}
+        app.UseSimplifyWeb();
+    }
 }
 ```
 

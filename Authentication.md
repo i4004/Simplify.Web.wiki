@@ -1,6 +1,8 @@
-Simplify.Web uses default Microsoft OWIN authentication modules which is using `IOwinContext.Authentication`.
+# Authentication
 
-### Example of using cookie authentication
+Simplify.Web uses default Microsoft.AspNetCore.Authentication modules .
+
+## Example of using cookie authentication
 
 [Cookie authentication registration](https://github.com/i4004/Simplify.Web/blob/master/src/SampleApps/SampleApp.SelfHosted/Startup.cs), [user login](https://github.com/i4004/Simplify.Web/blob/master/src/SampleApps/SampleApp.SelfHosted/Controllers/Accounts/LoginController.cs)
 

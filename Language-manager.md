@@ -1,12 +1,14 @@
+# Language manager
+
 `LanguageManager` is a class which provides current language info, functionality to change current request/user language.
 
-### Properties and methods
+## Properties and methods
 
 * `Language` - current request language;
 * `SetCookieLanguage("en")` - creates cookie language variable, which will be used on next requests and will set user request language;
 * `SetCurrentLanguage("en")` - sets language only for current request.
 
-### Logic of setting language by framework
+## Logic of setting language by framework
 
 On begin request:
 
