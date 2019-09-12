@@ -14,7 +14,7 @@
 ## Simplify.Web pipeline
 
 1. Simplify.Web receives incoming HTTP request;
-2. Creates instances of controllers (which can handle current request) via [Simplify.ID](https://github.com/i4004/Simplify/wiki/Simplify.DI) IOC container;
+2. Creates instances of controllers (which can handle current request) via [Simplify.DI](https://github.com/i4004/Simplify/wiki/Simplify.DI) IOC container;
 3. Executes controllers instances;
 4. Processes controllers responses;
 5. Builds page:
